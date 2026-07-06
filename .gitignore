@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Database
+database/*.db
+database/*.db-journal
+
+# Data exports (keep imports template folder)
+data/exports/*
+!data/exports/.gitkeep
+data/imports/*
+!data/imports/.gitkeep
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local tooling
+agent-tools/
+terminals/
+tools/
+github-upload/
+heartymeals-github.zip
